@@ -43,7 +43,16 @@
       "reactCompiler": true
     },
     "extra": {
-      "packBaseUrl": "https://github.com/dar-cambio/tipitaka-offline/releases/download/pack-v1/"
-    }
+      "packBaseUrl": "https://github.com/dar-cambio/tipitaka-offline/releases/download/pack-v1/",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ff4e5540-7e55-45f6-9064-e19a7a4ed3cd"
+      }
+    },
+    "owner": "darshana_cambio"
   }
 }
