@@ -6,7 +6,7 @@ Expo SDK 58, React Native 0.88, Android first. Plan: `docs/superpowers/plans/202
 
 **Written and checked on a computer:** all screens (download, home, library, reader, search, topics, settings, about) and all logic behind them.
 
-**Never run on a phone.** No Android phone or emulator was available, no pack is published yet, and no APK has been built. Until the lists below are filled in, treat every screen as unproven.
+**Never run on a phone.** The pack is published and a first APK was built on 2026-12-25 (Expo `preview` profile), but nobody has installed it yet. Until the lists below are filled in, treat every screen as unproved.
 
 ### Checked on a computer
 
@@ -77,7 +77,7 @@ Printed page numbers: the reader shows the stored page for Pali and the next pag
 
 | Check | Target | Result |
 |---|---|---|
-| APK size | — | not built |
+| APK size | — | 99.5 MB (four processor types in one file; a phone installs one of them) |
 | First-run download and install on Wi-Fi | Under 3 minutes | not run |
 | Space used after install | Under 300 MB (about 220 MB more while a downloaded update waits for the next start) | not run |
 | Cold start to home, pack installed | Under 3 seconds | not run |
@@ -90,8 +90,8 @@ Printed page numbers: the reader shows the stored page for Pali and the next pag
 
 1. The pack is published: the `pack-v1` release holds `manifest.json` and the zip (first published 2026-12-25 by the "Build text pack" job). See the root `README.md`.
 2. `expo.extra.packBaseUrl` in `app.json` holds the release address of this repository, ending in `/releases/download/pack-v1/`. Change it if the repository moves. If it ever holds `<owner>/<repo>` again, the app says "The download address is not set in this build".
-3. Run `npx eas-cli@latest login` and `npx eas-cli@latest init`.
-4. Build: `npx eas-cli@latest build --profile preview --platform android`.
+3. The app is linked to its Expo project (`expo.extra.eas.projectId` and `expo.owner` in `app.json`). Someone else building it must run `npx eas-cli@latest login` and set their own.
+4. Build: `npx eas-cli@latest build --profile preview --platform android` (run in `apps/mobile`). The root `package-lock.json` names no registry host, so the build server installs the pinned versions from the public registry.
 
 ## How the code is laid out
 
