@@ -1,0 +1,151 @@
+name: Build text pack
+
+# Rebuilds the text pack from tipitaka.lk and publishes it to the release "pack-v1".
+# The licence of the text asks that copies stay in sync with corrections, so this runs every week.
+# The "1" in the release name is the pack schema version: an app only ever reads the release
+# of the schema it understands. A change to the schema, to the tokenizer or to
+# packages/textkit/src/normalize.ts needs a new schema version and a new release name.
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # Mondays 02:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/packer/src/**'
+      - 'packages/textkit/src/**'
+      - 'data/**'
+      - '.github/workflows/build-pack.yml'
+
+# The build job can only read. Only the publish job, which runs none of our dependencies, can write.
+permissions:
+  contents: read
+
+concurrency:
+  group: build-pack
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: pack-v1
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      publish: ${{ steps.decide.outputs.publish }}
+      keep: ${{ steps.previous.outputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22' # the builder uses node:sqlite and runs TypeScript directly; both need Node 22.18 or newer
+
+      - name: Install and test the builder
+        run: |
+          # Only the two packages the builder needs, not the phone app.
+          npm install --no-audit --no-fund --include-workspace-root --workspace @tipitaka/textkit --workspace @tipitaka/packer
+          npx vitest run packages tools
+
+      - name: Get the source text
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/pathnirvana/tipitaka.lk.git "$RUNNER_TEMP/tipitaka.lk"
+          git -C "$RUNNER_TEMP/tipitaka.lk" sparse-checkout set public/static/text public/static/text-apz
+
+      - name: Get the manifest of the pack that is published now
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # "There is no release yet" and "GitHub did not answer" must not look the same:
+          # without the previous manifest the new pack is not compared with anything.
+          code=$(curl -sS -o "$RUNNER_TEMP/release.json" -w '%{http_code}' \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/releases/tags/$RELEASE_TAG")
+          if [ "$code" = "404" ]; then
+            echo "No release yet. This is the first pack."
+          elif [ "$code" != "200" ]; then
+            echo "GitHub answered $code when asked for the release. Stopping, so nothing is published unchecked."
+            exit 1
+          elif ! node -e "process.exit(require(process.argv[1]).assets.some(a => a.name === 'manifest.json') ? 0 : 1)" "$RUNNER_TEMP/release.json"; then
+            echo "The release has no manifest yet (an earlier first publish did not finish). Treating this as the first pack."
+          else
+            gh release download "$RELEASE_TAG" --pattern manifest.json --dir "$RUNNER_TEMP/previous"
+            echo "manifest=$RUNNER_TEMP/previous/manifest.json" >> "$GITHUB_OUTPUT"
+            echo "sha=$(node -p "require(process.argv[1]).dbSha256" "$RUNNER_TEMP/previous/manifest.json")" >> "$GITHUB_OUTPUT"
+            echo "file=$(node -p "require(process.argv[1]).file" "$RUNNER_TEMP/previous/manifest.json")" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build and check the pack
+        env:
+          PREVIOUS: ${{ steps.previous.outputs.manifest }}
+        run: npm run pack -- build --source "$RUNNER_TEMP/tipitaka.lk" --out out ${PREVIOUS:+--previous "$PREVIOUS"}
+
+      - name: Decide whether the pack is new
+        id: decide
+        env:
+          PREVIOUS_SHA: ${{ steps.previous.outputs.sha }}
+        run: |
+          # The same text gives the same database, byte for byte. Publishing it again would only
+          # make every phone download 50 MB for nothing.
+          new_sha=$(node -p "require('./out/manifest.json').dbSha256")
+          if [ "$new_sha" = "$PREVIOUS_SHA" ]; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "The pack is the same as the published one. Nothing to publish."
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Hand the pack to the publish job
+        if: steps.decide.outputs.publish == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pack
+          path: |
+            out/manifest.json
+            out/sutta-pack-*.zip
+          if-no-files-found: error
+          retention-days: 3
+
+  publish:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      KEEP: ${{ needs.build.outputs.keep }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pack
+          path: out
+
+      - name: Publish
+        run: |
+          version=$(node -p "require('./out/manifest.json').packVersion")
+          source_commit=$(node -p "require('./out/manifest.json').sourceCommit")
+          zip=$(node -p "require('./out/manifest.json').file")
+          notes="Text pack $version, built from tipitaka.lk commit $source_commit.
+
+          Text: Buddha Jayanthi Tripitaka and Sinhala translations from tipitaka.lk and pitaka.lk (CC BY-ND 4.0). Unmodified."
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" --target "$GITHUB_SHA" --latest=false --title "Text pack (schema 1)" --notes "$notes"
+          fi
+          # The zip has the hash of its content in its name, so it never replaces the zip a phone
+          # may be downloading. The manifest goes last and is the switch to the new pack.
+          gh release upload "$RELEASE_TAG" "out/$zip" --clobber
+          gh release upload "$RELEASE_TAG" out/manifest.json --clobber
+          gh release edit "$RELEASE_TAG" --notes "$notes"
+          # Remove older zips, but keep the one before this, for phones that read the old manifest a moment ago.
+          gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | while read -r name; do
+            case "$name" in
+              "$zip" | "$KEEP" | manifest.json) ;;
+              sutta-pack*.zip) gh release delete-asset "$RELEASE_TAG" "$name" --yes ;;
+            esac
+          done

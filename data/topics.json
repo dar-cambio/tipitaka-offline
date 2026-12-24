@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "anger",
+    "title_si": "ක්‍රෝධය",
+    "title_en": "Anger",
+    "suttas": [
+      {
+        "node": "mn-1-3#2",
+        "title": "කකචූපමසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1-7#4",
+        "title": "අක්කොසසුත්තං.",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1-7#75",
+        "title": "වෙපචිත්තිසුත්තං.",
+        "note_si": ""
+      },
+      {
+        "node": "an-7-2#13",
+        "title": "[කොධන සුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-5-4#14",
+        "title": "[පඨම ආඝාතපටිවිනයසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "kn-dhp#18",
+        "title": "17. කොධවග්ගො.",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "parents",
+    "title_si": "මව්පියන්",
+    "title_en": "Parents",
+    "suttas": [
+      {
+        "node": "dn-3-5#4",
+        "title": "සිගාලසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-iti#121",
+        "title": "[සබ්රහ්මකසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1-7#22",
+        "title": "මාතුපොසකසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-khp#6",
+        "title": "5. මඞ්ගලසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-jat-22#4",
+        "title": "3. සාමජාතකං",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "death",
+    "title_si": "මරණය",
+    "title_en": "Death",
+    "suttas": [
+      {
+        "node": "an-6#23",
+        "title": "[පඨම මරණසති සුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-6#24",
+        "title": "[දුතිය මරණසති සුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1-3#29",
+        "title": "පබ්බතූපමසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-snp-3#9",
+        "title": "සල්ලසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-dhp#12",
+        "title": "11. ජරාවග්ගො",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "friendship",
+    "title_si": "කල්‍යාණ මිත්‍රයෝ",
+    "title_en": "Good friends",
+    "suttas": [
+      {
+        "node": "sn-5#5",
+        "title": "උපඩ්ඪසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-ud#36",
+        "title": "මෙඝියසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1-3#21",
+        "title": "කල්යාණමිත්තසුත්තං.",
+        "note_si": ""
+      },
+      {
+        "node": "kn-snp-2#4",
+        "title": "හිරිසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "dn-3-5#4",
+        "title": "සිගාලසුත්තං",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "giving",
+    "title_si": "දානය",
+    "title_en": "Giving",
+    "suttas": [
+      {
+        "node": "an-5#40",
+        "title": "[සීහසෙනාපතිසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-5#41",
+        "title": "[දානානිසංසසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-8#43",
+        "title": "සප්පුරිසදාන සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "an-9#24",
+        "title": "වෙලාම සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-3-4#13",
+        "title": "දක්ඛිණාවිභඞ්ග සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1#49",
+        "title": "කිංදදසුත්තං.",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1#38",
+        "title": "මච්ඡරිසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-1#39",
+        "title": "සාධුසුත්තං",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "loving-kindness",
+    "title_si": "මෛත්‍රිය",
+    "title_en": "Loving-kindness",
+    "suttas": [
+      {
+        "node": "kn-khp#10",
+        "title": "9. මෙත්තසුත්තං.",
+        "note_si": ""
+      },
+      {
+        "node": "an-11#18",
+        "title": "මෙත්තානිසංස සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "an-8#4",
+        "title": "මෙත්තානිසංස සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-2-5#91",
+        "title": "ඔක්ඛාසතසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-1-3#2",
+        "title": "කකචූපමසුත්තං",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "mindfulness",
+    "title_si": "සතිය",
+    "title_en": "Mindfulness",
+    "suttas": [
+      {
+        "node": "mn-1#12",
+        "title": "සතිපට්ඨානසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "dn-2-7#3",
+        "title": "මහාසතිපට්ඨානසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-3-2#9",
+        "title": "ආනාපානසති සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-3-2#10",
+        "title": "කායගතාසති සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-5-3#22",
+        "title": "සෙදකසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-5-3#8",
+        "title": "සකුණග්ඝිසුත්තං",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "four-noble-truths",
+    "title_si": "චතුරාර්ය සත්‍යය",
+    "title_en": "The four noble truths",
+    "suttas": [
+      {
+        "node": "sn-5-12#14",
+        "title": "ධම්මචක්කප්පවත්තනසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-3-4#12",
+        "title": "සච්චවිභඞ්ග සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-1#11",
+        "title": "සම්මාදිට්ඨිසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-5-12#36",
+        "title": "සිංසපාසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "mn-1-3#9",
+        "title": "මහාහත්ථිපදොපමසුත්තං",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "lay-life",
+    "title_si": "ගිහි ජීවිතය",
+    "title_en": "Lay life",
+    "suttas": [
+      {
+        "node": "dn-3-5#4",
+        "title": "සිගාලසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "an-8-2#6",
+        "title": "ව්යග්ඝපජ්ජ සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-khp#6",
+        "title": "5. මඞ්ගලසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "kn-snp#8",
+        "title": "පරාභවසුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "an-4-2#14",
+        "title": "[පත්තකම්මසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-4-2#15",
+        "title": "[අනණසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-5-4#33",
+        "title": "[ගිහීසුත්තං]",
+        "note_si": ""
+      }
+    ]
+  },
+  {
+    "slug": "impermanence",
+    "title_si": "අනිත්‍යය",
+    "title_en": "Impermanence",
+    "suttas": [
+      {
+        "node": "sn-3-1-2#9",
+        "title": "පඤ්චවග්ගිය සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-3-1-2#56",
+        "title": "අනිච්චසඤ්ඤා සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-3-1-2#49",
+        "title": "ඵෙණපිණ්ඩූපම සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "sn-3-1-2#51",
+        "title": "නඛසිඛොපම සුත්තං",
+        "note_si": ""
+      },
+      {
+        "node": "an-7-2#24",
+        "title": "[අරකසුත්තං]",
+        "note_si": ""
+      },
+      {
+        "node": "an-10-2#12",
+        "title": "ගිරිමානන්ද සුත්තං",
+        "note_si": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+export { FOLD, FOOTNOTE_POINTER, foldSpelling, normalizeExact } from './normalize.ts'
+export { STOP_WORDS, buildQuery, stem } from './query.ts'
+export type { BuiltQuery, QueryOptions, SearchMode, TextColumn } from './query.ts'
+export { parseMarkup } from './markup.ts'
+export type { MarkupRun } from './markup.ts'
+export type { Manifest } from './manifest.ts'
+export { displayPali, findRanges, wordsWithOffsets } from './display.ts'
+export type { WordSpan } from './display.ts'

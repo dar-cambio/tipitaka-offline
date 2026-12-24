@@ -1,0 +1,13 @@
+{
+  "name": "@tipitaka/packer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./testing": "./src/testing.ts",
+    "./build": "./src/build.ts"
+  },
+  "dependencies": {
+    "@tipitaka/textkit": "*"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "filename": "dn-1-3",
+  "pages": [
+    {
+      "pageNum": 150,
+      "pali": {
+        "entries": [
+          {
+            "type": "centered",
+            "text": "3.",
+            "level": 1
+          },
+          {
+            "type": "heading",
+            "text": "අම්බට්ඨසුත්තං",
+            "level": 3
+          },
+          {
+            "type": "gatha",
+            "text": "ඛත්තියො සෙට්ඨො ජනෙතස්මිං\nයෙ ගොත්තපටිසාරිනො.",
+            "level": 1
+          }
+        ],
+        "footnotes": []
+      },
+      "sinh": {
+        "entries": [
+          {
+            "type": "centered",
+            "text": "3.",
+            "level": 1
+          },
+          {
+            "type": "heading",
+            "text": "අම්බට්ඨ සූත්‍රය",
+            "level": 3
+          },
+          {
+            "type": "paragraph",
+            "text": "ගෝත්‍රය සලකන ජනයා අතර ක්ෂත්‍රියයා ශ්‍රේෂ්ඨ වේ."
+          }
+        ],
+        "footnotes": []
+      }
+    }
+  ],
+  "bookId": 10,
+  "pageOffset": 0,
+  "collection": "mula"
+}

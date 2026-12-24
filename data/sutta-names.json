@@ -1,0 +1,515 @@
+[
+  {
+    "node": "dn-1#2",
+    "title": "බ්රහ්මජාලසුත්තං",
+    "names": [
+      "බ්‍රහ්මජාල සූත්‍රය",
+      "brahmajala",
+      "Brahmajala Sutta"
+    ]
+  },
+  {
+    "node": "dn-1#3",
+    "title": "සාමඤ්ඤඵලසුත්තං",
+    "names": [
+      "සාමඤ්ඤඵල සූත්‍රය",
+      "samannaphala",
+      "Samannaphala Sutta"
+    ]
+  },
+  {
+    "node": "dn-1-3#3",
+    "title": "කූටදන්තසුත්තං",
+    "names": [
+      "කූටදන්ත සූත්‍රය",
+      "kutadanta",
+      "Kutadanta Sutta"
+    ]
+  },
+  {
+    "node": "dn-2#3",
+    "title": "මහානිදානසුත්තං",
+    "names": [
+      "මහානිදාන සූත්‍රය",
+      "mahanidana",
+      "Mahanidana Sutta"
+    ]
+  },
+  {
+    "node": "dn-2-3#1",
+    "title": "මහාපරිනිබ්බානසුත්තං",
+    "names": [
+      "මහා පරිනිර්වාණ සූත්‍රය",
+      "මහාපරිනිබ්බාන සූත්‍රය",
+      "පරිනිබ්බාන සූත්‍රය",
+      "mahaparinibbana",
+      "Mahaparinibbana Sutta"
+    ]
+  },
+  {
+    "node": "dn-2-7#2",
+    "title": "සක්කපඤ්හසුත්තං",
+    "names": [
+      "සක්කපඤ්හ සූත්‍රය",
+      "sakkapanha",
+      "Sakkapanha Sutta"
+    ]
+  },
+  {
+    "node": "dn-2-7#3",
+    "title": "මහාසතිපට්ඨානසුත්තං",
+    "names": [
+      "මහා සතිපට්ඨාන සූත්‍රය",
+      "mahasatipatthana",
+      "Mahasatipatthana Sutta"
+    ]
+  },
+  {
+    "node": "dn-3#4",
+    "title": "චක්කවත්තිසුත්තං",
+    "names": [
+      "චක්කවත්ති සීහනාද සූත්‍රය",
+      "චක්කවත්ති සූත්‍රය",
+      "cakkavatti",
+      "Cakkavatti Sihanada Sutta"
+    ]
+  },
+  {
+    "node": "dn-3#5",
+    "title": "අග්ගඤ්ඤසුත්තං",
+    "names": [
+      "අග්ගඤ්ඤ සූත්‍රය",
+      "agganna",
+      "Agganna Sutta"
+    ]
+  },
+  {
+    "node": "dn-3-5#4",
+    "title": "සිගාලසුත්තං",
+    "names": [
+      "සිඟාලෝවාද සූත්‍රය",
+      "සිගාලෝවාද සූත්‍රය",
+      "සිඟාල සූත්‍රය",
+      "sigalovada",
+      "singalovada",
+      "Sigalovada Sutta"
+    ]
+  },
+  {
+    "node": "mn-1#4",
+    "title": "සබ්බාසවසුත්තං",
+    "names": [
+      "සබ්බාසව සූත්‍රය",
+      "sabbasava",
+      "Sabbasava Sutta"
+    ]
+  },
+  {
+    "node": "mn-1#9",
+    "title": "වත්ථූපමසුත්තං",
+    "names": [
+      "වත්ථූපම සූත්‍රය",
+      "vatthupama",
+      "Vatthupama Sutta"
+    ]
+  },
+  {
+    "node": "mn-1#11",
+    "title": "සම්මාදිට්ඨිසුත්තං",
+    "names": [
+      "සම්මාදිට්ඨි සූත්‍රය",
+      "sammaditthi",
+      "Sammaditthi Sutta"
+    ]
+  },
+  {
+    "node": "mn-1#12",
+    "title": "සතිපට්ඨානසුත්තං",
+    "names": [
+      "සතිපට්ඨාන සූත්‍රය",
+      "satipatthana",
+      "Satipatthana Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-2#9",
+    "title": "මධුපිණ්ඩිකසුත්තං",
+    "names": [
+      "මධුපිණ්ඩික සූත්‍රය",
+      "madhupindika",
+      "Madhupindika Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-2#11",
+    "title": "විතක්කසණ්ඨානසුත්තං",
+    "names": [
+      "විතක්කසණ්ඨාන සූත්‍රය",
+      "vitakkasanthana",
+      "Vitakkasanthana Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-3#2",
+    "title": "කකචූපමසුත්තං",
+    "names": [
+      "කකචූපම සූත්‍රය",
+      "kakacupama",
+      "Kakacupama Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-3#3",
+    "title": "අලගද්දූපමසුත්තං",
+    "names": [
+      "අලගද්දූපම සූත්‍රය",
+      "alagaddupama",
+      "Alagaddupama Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-3#7",
+    "title": "අරියපරියෙසනසුත්තං",
+    "names": [
+      "අරියපරියේසන සූත්‍රය",
+      "පාසරාසි සූත්‍රය",
+      "ariyapariyesana",
+      "pasarasi",
+      "Ariyapariyesana Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-3#8",
+    "title": "චූළහත්ථිපදොපමසුත්තං",
+    "names": [
+      "චූළහත්ථිපදෝපම සූත්‍රය",
+      "culahatthipadopama",
+      "Culahatthipadopama Sutta"
+    ]
+  },
+  {
+    "node": "mn-1-3#9",
+    "title": "මහාහත්ථිපදොපමසුත්තං",
+    "names": [
+      "මහාහත්ථිපදෝපම සූත්‍රය",
+      "mahahatthipadopama",
+      "Mahahatthipadopama Sutta"
+    ]
+  },
+  {
+    "node": "mn-2-2#2",
+    "title": "අම්බලට්ඨික රාහුලොවාද සුත්තං",
+    "names": [
+      "අම්බලට්ඨික රාහුලෝවාද සූත්‍රය",
+      "ambalatthika rahulovada",
+      "Ambalatthika Rahulovada Sutta"
+    ]
+  },
+  {
+    "node": "mn-2-2#3",
+    "title": "මහාරාහුලොවාද සුත්තං",
+    "names": [
+      "මහා රාහුලෝවාද සූත්‍රය",
+      "maharahulovada",
+      "Maha Rahulovada Sutta"
+    ]
+  },
+  {
+    "node": "mn-2-4#3",
+    "title": "රට්ඨපාලසුත්තං",
+    "names": [
+      "රට්ඨපාල සූත්‍රය",
+      "ratthapala",
+      "Ratthapala Sutta"
+    ]
+  },
+  {
+    "node": "mn-2-4#7",
+    "title": "අඞ්ගුලිමාලසුත්තං",
+    "names": [
+      "අංගුලිමාල සූත්‍රය",
+      "angulimala",
+      "Angulimala Sutta"
+    ]
+  },
+  {
+    "node": "mn-3-2#9",
+    "title": "ආනාපානසති සුත්තං",
+    "names": [
+      "ආනාපානසති සූත්‍රය",
+      "ආනාපානස්සති සූත්‍රය",
+      "anapanasati",
+      "Anapanasati Sutta"
+    ]
+  },
+  {
+    "node": "mn-3-2#10",
+    "title": "කායගතාසති සුත්තං",
+    "names": [
+      "කායගතාසති සූත්‍රය",
+      "kayagatasati",
+      "Kayagatasati Sutta"
+    ]
+  },
+  {
+    "node": "mn-3-4#2",
+    "title": "භද්දෙකරත්ත සුත්තං",
+    "names": [
+      "භද්දේකරත්ත සූත්‍රය",
+      "bhaddekaratta",
+      "Bhaddekaratta Sutta"
+    ]
+  },
+  {
+    "node": "mn-3-4#6",
+    "title": "චූළකම්මවිභඞ්ග සුත්තං",
+    "names": [
+      "චූළකම්මවිභංග සූත්‍රය",
+      "චූල කර්ම විභංග සූත්‍රය",
+      "culakammavibhanga",
+      "Culakammavibhanga Sutta"
+    ]
+  },
+  {
+    "node": "mn-3-4#12",
+    "title": "සච්චවිභඞ්ග සුත්තං",
+    "names": [
+      "සච්චවිභංග සූත්‍රය",
+      "saccavibhanga",
+      "Saccavibhanga Sutta"
+    ]
+  },
+  {
+    "node": "mn-3-4#13",
+    "title": "දක්ඛිණාවිභඞ්ග සුත්තං",
+    "names": [
+      "දක්ඛිණාවිභංග සූත්‍රය",
+      "dakkhinavibhanga",
+      "Dakkhinavibhanga Sutta"
+    ]
+  },
+  {
+    "node": "sn-1-7#4",
+    "title": "අක්කොසසුත්තං.",
+    "names": [
+      "අක්කෝස සූත්‍රය",
+      "akkosa",
+      "Akkosa Sutta"
+    ]
+  },
+  {
+    "node": "sn-1-7#74",
+    "title": "ධජග්ගසුත්තං.",
+    "names": [
+      "ධජග්ග සූත්‍රය",
+      "dhajagga",
+      "Dhajagga Sutta"
+    ]
+  },
+  {
+    "node": "sn-3-1-2#9",
+    "title": "පඤ්චවග්ගිය සුත්තං",
+    "names": [
+      "අනත්තලක්ඛණ සූත්‍රය",
+      "අනාත්මලක්ෂණ සූත්‍රය",
+      "anattalakkhana",
+      "Anattalakkhana Sutta"
+    ]
+  },
+  {
+    "node": "sn-3-1-2#49",
+    "title": "ඵෙණපිණ්ඩූපම සුත්තං",
+    "names": [
+      "ඵේණපිණ්ඩූපම සූත්‍රය",
+      "phenapindupama",
+      "Phenapindupama Sutta"
+    ]
+  },
+  {
+    "node": "sn-4#33",
+    "title": "ආදිත්තපරියායසුත්තං",
+    "names": [
+      "ආදිත්තපරියාය සූත්‍රය",
+      "ආදිත්ත සූත්‍රය",
+      "adittapariyaya",
+      "Adittapariyaya Sutta"
+    ]
+  },
+  {
+    "node": "sn-5-12#14",
+    "title": "ධම්මචක්කප්පවත්තනසුත්තං",
+    "names": [
+      "ධම්මචක්කප්පවත්තන සූත්‍රය",
+      "දම්සක් පැවතුම් සූත්‍රය",
+      "ධම්මචක්ක සූත්‍රය",
+      "dhammacakka",
+      "dhammacakkappavattana",
+      "Dhammacakkappavattana Sutta"
+    ]
+  },
+  {
+    "node": "an-3-2#18",
+    "title": "3. 2. 2. 5.",
+    "names": [
+      "කාලාම සූත්‍රය",
+      "කේසමුත්ති සූත්‍රය",
+      "kalama",
+      "kesamutti",
+      "Kalama Sutta"
+    ]
+  },
+  {
+    "node": "an-8-2#6",
+    "title": "ව්යග්ඝපජ්ජ සුත්තං",
+    "names": [
+      "ව්‍යග්ඝපජ්ජ සූත්‍රය",
+      "දීඝජානු සූත්‍රය",
+      "vyagghapajja",
+      "dighajanu",
+      "Vyagghapajja Sutta"
+    ]
+  },
+  {
+    "node": "an-9#24",
+    "title": "වෙලාම සුත්තං",
+    "names": [
+      "වේලාම සූත්‍රය",
+      "velama",
+      "Velama Sutta"
+    ]
+  },
+  {
+    "node": "an-10-2#12",
+    "title": "ගිරිමානන්ද සුත්තං",
+    "names": [
+      "ගිරිමානන්ද සූත්‍රය",
+      "girimananda",
+      "Girimananda Sutta"
+    ]
+  },
+  {
+    "node": "an-11#18",
+    "title": "මෙත්තානිසංස සුත්තං",
+    "names": [
+      "මෙත්තානිසංස සූත්‍රය",
+      "මෛත්‍රී ආනිසංස සූත්‍රය",
+      "mettanisamsa",
+      "Mettanisamsa Sutta"
+    ]
+  },
+  {
+    "node": "kn-khp#6",
+    "title": "5. මඞ්ගලසුත්තං",
+    "names": [
+      "මහා මංගල සූත්‍රය",
+      "මංගල සූත්‍රය",
+      "mangala",
+      "maha mangala",
+      "Mangala Sutta"
+    ]
+  },
+  {
+    "node": "kn-khp#7",
+    "title": "6. රතනසුත්තං",
+    "names": [
+      "රතන සූත්‍රය",
+      "ratana",
+      "Ratana Sutta"
+    ]
+  },
+  {
+    "node": "kn-khp#8",
+    "title": "7. තිරොකුඩ්ඩසුත්තං",
+    "names": [
+      "තිරෝකුඩ්ඩ සූත්‍රය",
+      "tirokudda",
+      "Tirokudda Sutta"
+    ]
+  },
+  {
+    "node": "kn-khp#9",
+    "title": "8. නිධිකණ්ඩසුත්තං",
+    "names": [
+      "නිධිකණ්ඩ සූත්‍රය",
+      "nidhikanda",
+      "Nidhikanda Sutta"
+    ]
+  },
+  {
+    "node": "kn-khp#10",
+    "title": "9. මෙත්තසුත්තං.",
+    "names": [
+      "කරණීය මෙත්ත සූත්‍රය",
+      "කරණීයමෙත්ත සූත්‍රය",
+      "මෛත්‍රී සූත්‍රය",
+      "මෙත්ත සූත්‍රය",
+      "karaniya metta",
+      "karaniyametta",
+      "Karaniya Metta Sutta"
+    ]
+  },
+  {
+    "node": "kn-dhp#1",
+    "title": "ධම්මපදපාළි",
+    "names": [
+      "ධම්මපදය",
+      "දම්පියාව",
+      "dhammapada",
+      "Dhammapada"
+    ]
+  },
+  {
+    "node": "kn-snp#4",
+    "title": "ධනියසුත්තං",
+    "names": [
+      "ධනිය සූත්‍රය",
+      "dhaniya",
+      "Dhaniya Sutta"
+    ]
+  },
+  {
+    "node": "kn-snp#5",
+    "title": "ඛග්ගවිසාණ සුත්තං",
+    "names": [
+      "ඛග්ගවිසාණ සූත්‍රය",
+      "khaggavisana",
+      "Khaggavisana Sutta"
+    ]
+  },
+  {
+    "node": "kn-snp#8",
+    "title": "පරාභවසුත්තං",
+    "names": [
+      "පරාභව සූත්‍රය",
+      "parabhava",
+      "Parabhava Sutta"
+    ]
+  },
+  {
+    "node": "kn-snp#9",
+    "title": "වසල සුත්තං",
+    "names": [
+      "වසල සූත්‍රය",
+      "vasala",
+      "Vasala Sutta"
+    ]
+  },
+  {
+    "node": "kn-snp#12",
+    "title": "ආළවකසුත්තං",
+    "names": [
+      "ආළවක සූත්‍රය",
+      "alavaka",
+      "Alavaka Sutta"
+    ]
+  },
+  {
+    "node": "kn-snp-3#9",
+    "title": "සල්ලසුත්තං",
+    "names": [
+      "සල්ල සූත්‍රය",
+      "salla",
+      "Salla Sutta"
+    ]
+  }
+]

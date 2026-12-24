@@ -1,0 +1,9 @@
+node_modules
+dist
+out
+*.db
+*.zip
+.expo
+.source
+.superpowers
+package-lock.json

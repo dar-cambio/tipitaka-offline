@@ -1,0 +1,67 @@
+{
+  "filename": "kn-dhp",
+  "pages": [
+    {
+      "pageNum": 26,
+      "pali": {
+        "entries": [
+          {
+            "type": "heading",
+            "text": "ධම්මපදපාළි",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "යමකවග්ගො{1}",
+            "level": 1
+          },
+          {
+            "type": "gatha",
+            "text": "මනොපුබ්බඞ්ගමා ධම්මා මනොසෙට්ඨා මනොමයා,\nමනසා චෙ පදුට්ඨෙන භාසති වා කරොති වා.",
+            "level": 1
+          }
+        ],
+        "footnotes": []
+      },
+      "sinh": {
+        "entries": [
+          {
+            "type": "heading",
+            "text": "ධම්මපදය",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "යමක වර්ගය",
+            "level": 1
+          },
+          {
+            "type": "paragraph",
+            "text": "ධර්මයෝ සිත පෙරටු කොට ඇත්තාහ. සිත ශ්‍රේෂ්ඨ කොට ඇත්තාහ."
+          }
+        ],
+        "footnotes": []
+      }
+    },
+    {
+      "pageNum": 28,
+      "pali": {
+        "entries": [
+          {
+            "type": "gatha",
+            "text": "න හි වෙරෙන වෙරානි සම්මන්තීධ කුදාචනං,\nඅවෙරෙන ච සම්මන්ති එස ධම්මො සනන්තනො.",
+            "level": 1
+          }
+        ],
+        "footnotes": []
+      },
+      "sinh": {
+        "entries": [],
+        "footnotes": []
+      }
+    }
+  ],
+  "bookId": 28,
+  "pageOffset": 0,
+  "collection": "mula"
+}
