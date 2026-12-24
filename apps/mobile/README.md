@@ -44,7 +44,7 @@ If check 2 fails: publish the pack as a plain `sutta.db` and skip unzipping.
 | Start the download, switch off Wi-Fi at about 50%, switch it on, tap Try again | The download continues from about 50% | not run |
 | Fresh install in flight mode | The "no internet" message with Try again | not run |
 
-The download asks GitHub for the file in 2 MB parts (HTTP `Range`), tries each part three times, and keeps the screen awake. The reviewer read Expo's Android source and found the request is sent as written; against GitHub's file server on a real phone it is **not yet proved**.
+The download asks GitHub for the file in 2 MB parts (HTTP `Range`), tries each part three times, and keeps the screen awake. Checked from a computer on 2026-12-25 against the published `pack-v1` release, with no login: `manifest.json` answers 200; a 2 MB part from the middle of the zip answers 206 with the right `Content-Range`; the whole zip (52,129,242 bytes) has the SHA-256 the manifest names. The same download through the Expo modules on a real phone is **not yet proved**.
 
 Also to try on the phone: leave the app while it says "Checking and unpacking", then come back; publish a second pack and check that Settings → "Check for newer text" shows its size and asks before downloading; publish a pack with `schemaVersion` 2 and check that the old text stays and the app says it must be updated.
 
@@ -88,7 +88,7 @@ Printed page numbers: the reader shows the stored page for Pali and the next pag
 
 ## Before the first real build
 
-1. Publish the pack (the `pack-v1` release with `manifest.json` and the zip). See the root `README.md`.
+1. The pack is published: the `pack-v1` release holds `manifest.json` and the zip (first published 2026-12-25 by the "Build text pack" job). See the root `README.md`.
 2. `expo.extra.packBaseUrl` in `app.json` holds the release address of this repository, ending in `/releases/download/pack-v1/`. Change it if the repository moves. If it ever holds `<owner>/<repo>` again, the app says "The download address is not set in this build".
 3. Run `npx eas-cli@latest login` and `npx eas-cli@latest init`.
 4. Build: `npx eas-cli@latest build --profile preview --platform android`.
